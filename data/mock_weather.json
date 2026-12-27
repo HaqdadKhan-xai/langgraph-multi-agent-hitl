@@ -1,0 +1,486 @@
+{
+  "Multan": {
+    "Monday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Tuesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Wednesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Thursday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Friday": {
+      "morning": {
+        "condition": "Rain",
+        "temp_c": 21,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Clear",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Saturday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 29,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Sunday": {
+      "morning": {
+        "condition": "Clear",
+        "temp_c": 26,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 38,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Rain",
+        "temp_c": 24,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      }
+    }
+  },
+  "Lahore": {
+    "Monday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Tuesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Wednesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Thursday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Friday": {
+      "morning": {
+        "condition": "Rain",
+        "temp_c": 16,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Clear",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Saturday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 24,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Sunday": {
+      "morning": {
+        "condition": "Clear",
+        "temp_c": 21,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 32,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Rain",
+        "temp_c": 19,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      }
+    }
+  },
+  "Faisalabad": {
+    "Monday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Tuesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Wednesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Thursday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Friday": {
+      "morning": {
+        "condition": "Rain",
+        "temp_c": 17,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Clear",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Saturday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 25,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Sunday": {
+      "morning": {
+        "condition": "Clear",
+        "temp_c": 22,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 34,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Rain",
+        "temp_c": 20,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      }
+    }
+  },
+  "Islamabad": {
+    "Monday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Tuesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Wednesday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Thursday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Friday": {
+      "morning": {
+        "condition": "Rain",
+        "temp_c": 12,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Clear",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Saturday": {
+      "morning": {
+        "condition": "Sunny",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Sunny",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Sunny",
+        "temp_c": 19,
+        "travel_tip": "Clear and calm — comfortable for overnight travel or check-in."
+      }
+    },
+    "Sunday": {
+      "morning": {
+        "condition": "Clear",
+        "temp_c": 17,
+        "travel_tip": "Clear skies and cool air — a good time to start the journey."
+      },
+      "afternoon": {
+        "condition": "Clear",
+        "temp_c": 27,
+        "travel_tip": "Sunny and warm — carry water and wear light clothing."
+      },
+      "night": {
+        "condition": "Rain",
+        "temp_c": 14,
+        "travel_tip": "Rain expected — roads may be slower, carry an umbrella and allow extra travel time."
+      }
+    }
+  }
+}

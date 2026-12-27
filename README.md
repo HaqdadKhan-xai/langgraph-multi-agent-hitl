@@ -98,18 +98,6 @@ flowchart TD
 6. 🏁 When the final response is ready, the Supervisor routes to `finish` and the graph ends.
 
 
-**Graph side, `agents.py`: the node pauses and waits**
-
-```python
-decision = interrupt({
-    "type": "weather_approval",
-    "message": "Rain is expected. Switch slot, or keep it anyway?",
-})
-# graph is paused here, state saved in SQLite
-if decision == "keep":
-    return {"selected_slot": state["preferred_slot"], "user_override": True}
-```
-
 **App side, `app.py`: the button resumes the same thread**
 
 ```python

@@ -28,9 +28,9 @@ A team research project on multi-agent coordination with **LangGraph**, applied 
 
 | Member | GitHub |
 |---|---|
-| Member 1 Name | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
-| Member 2 Name | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
-| Member 3 Name | [@hassan84-coder](https://github.com/hassan84-coder) |
+| Member 1 | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
+| Member 2 | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
+| Member 3 | [@hassan84-coder](https://github.com/hassan84-coder) |
 
 ## ✨ Features
 

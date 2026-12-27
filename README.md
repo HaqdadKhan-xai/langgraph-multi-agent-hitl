@@ -6,14 +6,12 @@
 
 [Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 [LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C?style=for-the-badge)
-[Groq](https://img.shields.io/badge/Groq-LLM-F55036?style=for-the-badge)
 [Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 [SQLite](https://img.shields.io/badge/SQLite-Checkpointing-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 [HITL](https://img.shields.io/badge/HITL-4%20Pauses-orange?style=for-the-badge)
 [Agents](https://img.shields.io/badge/Agents-5-blue?style=for-the-badge)
 [Cities](https://img.shields.io/badge/Cities-4-green?style=for-the-badge)
 [Team](https://img.shields.io/badge/Team-3%20Members-purple?style=for-the-badge)
-[Status](https://img.shields.io/badge/Status-Research%20Project-success?style=for-the-badge)
 
 **🌦 Weather &nbsp;•&nbsp; 🚌 Bus &nbsp;•&nbsp; 🏨 Hotel &nbsp;•&nbsp; 🗺 Itinerary &nbsp;•&nbsp; 🎯 Final Coordinator**
 
@@ -25,18 +23,14 @@
 
 A team research project on multi-agent coordination with **LangGraph**, applied to intercity travel booking in Pakistan. A supervisor agent routes the flow between weather, bus, hotel and itinerary agents, while the user stays in control through **human-in-the-loop (HITL)** approvals.
 
-We built a complete booking flow for **Lahore, Multan, Faisalabad and Islamabad** with **4 HITL pauses**, Groq-powered routing and itinerary generation, and SQLite checkpointing, so every trip is saved as a separate thread that can be reloaded, resumed or deleted.
-
-> [!IMPORTANT]
-> The graph never books on its own. It **pauses 4 times** and waits for the user's decision before continuing.
 
 ## 👥 Team
 
 | Member | GitHub |
 |---|---|
-| Member 1 Name | [@username1](https://github.com/username1) |
-| Member 2 Name | [@username2](https://github.com/username2) |
-| Member 3 Name | [@username3](https://github.com/username3) |
+| Member 1 Name | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
+| Member 2 Name | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
+| Member 3 Name | [@hassan84-coder](https://github.com/hassan84-coder) |
 
 ## ✨ Features
 
@@ -103,10 +97,6 @@ flowchart TD
 5. ▶️ When the user clicks a button, the app sends `Command(resume=...)` with the same `thread_id`, and the graph continues from exactly where it stopped.
 6. 🏁 When the final response is ready, the Supervisor routes to `finish` and the graph ends.
 
-<details>
-<summary>👆 <b>Click to see how interrupt + resume works in code</b></summary>
-
-<br>
 
 **Graph side, `agents.py`: the node pauses and waits**
 
@@ -153,30 +143,6 @@ run_graph(graph, Command(resume="keep"), cfg)
 | 🎨 Frontend | Streamlit |
 | 📦 Data | Local mock JSON files for buses, hotels and weather |
 
-<details>
-<summary>📁 <b>Click to see the project structure</b></summary>
-
-<br>
-
-```text
-travel_system/
-├── app.py                  # Streamlit UI, thread management, resume buttons
-├── assets/                 # City and bus images
-├── data/
-│   ├── mock_buses.json
-│   ├── mock_hotels.json
-│   ├── mock_weather.json
-│   └── checkpoints.sqlite  # Saved thread states (auto-created)
-├── src/
-│   ├── agents.py           # Supervisor and all agent nodes
-│   ├── graph.py            # Graph wiring, checkpointer, thread delete
-│   ├── state.py            # TravelState schema
-│   ├── tools.py            # Bus/hotel/weather search helpers
-│   └── config.py           # Cities, slots, Groq and path settings
-├── travel_plans/           # Auto-saved confirmed plans
-├── .env                    # GROQ_API_KEY (not committed)
-└── requirements.txt
-```
 
 </details>
 
@@ -189,44 +155,12 @@ pip install -r requirements.txt
 
 Create a `.env` file in the `travel_system` folder:
 
-```env
-GROQ_API_KEY=your_groq_api_key_here
-```
 
 Then start the app:
 
 ```bash
 streamlit run app.py
 ```
-
-> [!WARNING]
-> Never commit your `.env` file or Groq API key to GitHub. Add `.env` to `.gitignore`.
-
-## 💬 Example
-
-```text
-Lahore to Multan, Friday morning, 2 nights, 2 passengers
-```
-
-🌦 Weather check &nbsp;➜&nbsp; ⏸ slot approval if rain &nbsp;➜&nbsp; 🚌 bus selection &nbsp;➜&nbsp; 🏨 hotel selection &nbsp;➜&nbsp; 🗺 AI itinerary &nbsp;➜&nbsp; 🎯 booking approval &nbsp;➜&nbsp; ✅ confirmed
-
-## ✅ Research Checklist
-
-- [x] Supervisor-based multi-agent routing
-- [x] Shared state schema with `TravelState`
-- [x] SQLite checkpointing with unique thread IDs
-- [x] Human-in-the-loop pauses with `interrupt()` and `Command(resume=...)`
-- [x] Thread reload, switch and delete
-- [x] LLM itinerary generation with fallback
-- [ ] Live bus, hotel and weather APIs
-- [ ] Real payment and booking integration
-- [ ] Quantitative evaluation against a single-agent baseline
-
-## 📝 Notes
-
-- 📦 Bus, hotel and weather data is mock data stored in local JSON files, used for demonstration.
-- 🧵 Each trip runs on its own thread, for example `PKT-20261227-001`. Old threads can be reopened from the sidebar, reloaded from the SQLite checkpoint, or deleted.
-- 🔁 If the Groq API is unavailable, the itinerary falls back to a built-in template so the flow still completes.
 
 ## ⚠️ Limitations
 

@@ -10,7 +10,6 @@
 [SQLite](https://img.shields.io/badge/SQLite-Checkpointing-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 [HITL](https://img.shields.io/badge/HITL-4%20Pauses-orange?style=for-the-badge)
 [Agents](https://img.shields.io/badge/Agents-5-blue?style=for-the-badge)
-[Cities](https://img.shields.io/badge/Cities-4-green?style=for-the-badge)
 [Team](https://img.shields.io/badge/Team-3%20Members-purple?style=for-the-badge)
 
 **🌦 Weather &nbsp;•&nbsp; 🚌 Bus &nbsp;•&nbsp; 🏨 Hotel &nbsp;•&nbsp; 🗺 Itinerary &nbsp;•&nbsp; 🎯 Final Coordinator**

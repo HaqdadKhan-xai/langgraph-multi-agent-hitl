@@ -27,13 +27,16 @@ A team research project on multi-agent coordination with **LangGraph**, applied 
 
 We built a complete booking flow for **Lahore, Multan, Faisalabad and Islamabad** with **4 HITL pauses**, Groq-powered routing and itinerary generation, and SQLite checkpointing, so every trip is saved as a separate thread that can be reloaded, resumed or deleted.
 
+> [!IMPORTANT]
+> The graph never books on its own. It **pauses 4 times** and waits for the user's decision before continuing.
+
 ## 👥 Team
 
 | Member | GitHub |
 |---|---|
-| Member 1 | [@HaqdadKhan-xai](https://github.com/HaqdadKhan-xai) |
-| Member 2 | [@enamulhaq768-star](https://github.com/enamulhaq768-star) |
-| Member 3 | [@hassan84-coder](https://github.com/hassan84-coder) |
+| Member 1 Name | [@username1](https://github.com/username1) |
+| Member 2 Name | [@username2](https://github.com/username2) |
+| Member 3 Name | [@username3](https://github.com/username3) |
 
 ## ✨ Features
 
@@ -44,6 +47,7 @@ We built a complete booking flow for **Lahore, Multan, Faisalabad and Islamabad*
 | 🗄 | **Checkpointing** | Trip state saved in SQLite against a unique `thread_id` |
 | 🧵 | **Thread management** | <kbd>➕ New Thread</kbd> <kbd>↻ Reload</kbd> <kbd>🗑 Delete This Thread</kbd> |
 | 🗺 | **AI itinerary** | Day-by-day travel plan generated with Groq |
+| 📍 | **Supported cities** | Lahore, Multan, Faisalabad and Islamabad |
 | 🎫 | **Booking summary** | Bus ticket, hotel voucher, grand total, downloadable plan |
 
 ## 🤖 Meet the Agents
@@ -59,9 +63,7 @@ We built a complete booking flow for **Lahore, Multan, Faisalabad and Islamabad*
 
 ## 🕸 How the Graph Works
 
-<details>
-<summary>👆 <b>Click to see the Mermaid graph code</b></summary>
-
+```mermaid
 flowchart TD
     START([START]) --> SUP[Supervisor]
     SUP -->|next_agent| W[Weather Agent]
@@ -92,7 +94,19 @@ flowchart TD
     class W,B,H,I,BP,EB,FR agent
     class WA,BS,HS,HA pause
     class START,END done
+```
 
+1. 🧭 The graph starts at the **Supervisor**, which reads the current state and sets `next_agent`.
+2. 🔀 Conditional edges route the flow to the selected agent.
+3. 🔁 After every agent, control returns to the Supervisor, which decides the next step.
+4. ⏸ Where a user decision is needed, the node calls `interrupt()` and the graph pauses. The state is saved in the SQLite checkpoint.
+5. ▶️ When the user clicks a button, the app sends `Command(resume=...)` with the same `thread_id`, and the graph continues from exactly where it stopped.
+6. 🏁 When the final response is ready, the Supervisor routes to `finish` and the graph ends.
+
+<details>
+<summary>👆 <b>Click to see how interrupt + resume works in code</b></summary>
+
+<br>
 
 **Graph side, `agents.py`: the node pauses and waits**
 
@@ -185,6 +199,8 @@ Then start the app:
 streamlit run app.py
 ```
 
+> [!WARNING]
+> Never commit your `.env` file or Groq API key to GitHub. Add `.env` to `.gitignore`.
 
 ## 💬 Example
 

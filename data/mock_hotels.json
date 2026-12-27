@@ -1,0 +1,182 @@
+[
+  {
+    "hotel_id": "HTL-MUL-01",
+    "name": "Multan Budget Lodge",
+    "city": "Multan",
+    "tier": "Budget",
+    "price_per_night_pkr": 4000,
+    "rating": 3.1,
+    "amenities": [
+      "WiFi",
+      "AC"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-MUL-02",
+    "name": "Multan Garden Hotel",
+    "city": "Multan",
+    "tier": "Mid-range",
+    "price_per_night_pkr": 8000,
+    "rating": 4.0,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-MUL-03",
+    "name": "Multan Royal Suites",
+    "city": "Multan",
+    "tier": "Premium",
+    "price_per_night_pkr": 15000,
+    "rating": 4.6,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking",
+      "Pool",
+      "Gym"
+    ],
+    "max_guests_per_room": 3
+  },
+  {
+    "hotel_id": "HTL-LAH-01",
+    "name": "Lahore City Inn",
+    "city": "Lahore",
+    "tier": "Budget",
+    "price_per_night_pkr": 5000,
+    "rating": 3.3,
+    "amenities": [
+      "WiFi",
+      "AC"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-LAH-02",
+    "name": "Lahore Heritage Hotel",
+    "city": "Lahore",
+    "tier": "Mid-range",
+    "price_per_night_pkr": 10000,
+    "rating": 4.1,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-LAH-03",
+    "name": "Lahore Skyline Suites",
+    "city": "Lahore",
+    "tier": "Premium",
+    "price_per_night_pkr": 18000,
+    "rating": 4.7,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking",
+      "Pool",
+      "Gym"
+    ],
+    "max_guests_per_room": 3
+  },
+  {
+    "hotel_id": "HTL-FAI-01",
+    "name": "Faisalabad Comfort Inn",
+    "city": "Faisalabad",
+    "tier": "Budget",
+    "price_per_night_pkr": 4500,
+    "rating": 3.2,
+    "amenities": [
+      "WiFi",
+      "AC"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-FAI-02",
+    "name": "Faisalabad Clock Tower Hotel",
+    "city": "Faisalabad",
+    "tier": "Mid-range",
+    "price_per_night_pkr": 9000,
+    "rating": 3.9,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-FAI-03",
+    "name": "Faisalabad Elite Suites",
+    "city": "Faisalabad",
+    "tier": "Premium",
+    "price_per_night_pkr": 16000,
+    "rating": 4.5,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking",
+      "Pool",
+      "Gym"
+    ],
+    "max_guests_per_room": 3
+  },
+  {
+    "hotel_id": "HTL-ISL-01",
+    "name": "Islamabad Margalla Inn",
+    "city": "Islamabad",
+    "tier": "Budget",
+    "price_per_night_pkr": 6000,
+    "rating": 3.4,
+    "amenities": [
+      "WiFi",
+      "AC"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-ISL-02",
+    "name": "Islamabad Capital Hotel",
+    "city": "Islamabad",
+    "tier": "Mid-range",
+    "price_per_night_pkr": 12000,
+    "rating": 4.2,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking"
+    ],
+    "max_guests_per_room": 2
+  },
+  {
+    "hotel_id": "HTL-ISL-03",
+    "name": "Islamabad Diplomatic Suites",
+    "city": "Islamabad",
+    "tier": "Premium",
+    "price_per_night_pkr": 22000,
+    "rating": 4.8,
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Breakfast",
+      "Parking",
+      "Pool",
+      "Gym"
+    ],
+    "max_guests_per_room": 3
+  }
+]
